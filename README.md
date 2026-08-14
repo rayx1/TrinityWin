@@ -39,3 +39,26 @@ TrinityWin application code and original assets are licensed under the BSD
 3-Clause License. See `LICENSE`. Bundled and downloaded components retain their
 respective licenses; see `THIRD_PARTY_NOTICES.md` and
 `THIRD_PARTY_LICENSES/`.
+
+## Download TrinityWin
+
+The latest Windows release is available from the
+[TrinityWin v0.3.0 release page](https://github.com/rayx1/TrinityWin/releases/tag/v0.3.0).
+
+### Quick download
+
+[**Download TrinityWin v0.3.0 for Windows (EXE)**](https://github.com/rayx1/TrinityWin/releases/download/v0.3.0/TrinityWin-v0.3.0-windows-x64.exe)
+
+You can also download the packaged ZIP, source archive, and SHA-256 checksums from
+the [GitHub release page](https://github.com/rayx1/TrinityWin/releases/tag/v0.3.0).
+
+> **Requirements:** 64-bit Windows 10/11 with WSL2 support. TrinityWin installs
+> and manages Trinity RNA-Seq inside an isolated WSL2 environment.
+>
+> **Windows security notice:** The current executable is not digitally signed,
+> so Microsoft Defender SmartScreen may display a warning on first launch.
+
+TrinityWin is an independent Windows/WSL2 integration developed by
+[Rashmiranjan Behera](https://rbehera.in). It is not affiliated with or endorsed
+by the upstream [Trinity RNA-Seq](https://github.com/trinityrnaseq/trinityrnaseq/)
+project.
