@@ -1,0 +1,31 @@
+TrinityWin 0.3.0
+
+WINDOWS / WSL2 APPLICATION CONTRIBUTION
+
+Rashmiranjan Behera
+Website: https://rbehera.in
+
+Original TrinityWin contribution:
+- Windows standalone application concept and workflow requirements
+- Native Windows graphical interface and usability direction
+- Managed WSL2 backend integration
+- WSL status, activation, installation, repair, cancellation, and uninstall
+- CPU and memory detection with allocation controls
+- Diagnostic display, copy, save, and packaged JSON reporting
+- Windows executable packaging, themed branding, splash screens, and documentation
+
+TrinityWin application code and original assets are released under the BSD
+3-Clause License. Copyright (c) 2026 Rashmiranjan Behera.
+
+UPSTREAM TRINITY CREDIT
+
+Trinity RNA-Seq de novo transcriptome assembly
+Official repository: https://github.com/trinityrnaseq/trinityrnaseq/
+Target release: Trinity 2.15.2
+Upstream license: BSD 3-Clause
+
+The Trinity assembly algorithms, scientific implementation, documentation, and
+upstream source code are the work of the Trinity RNA-Seq authors and
+contributors. TrinityWin does not claim authorship of Trinity itself.
+TrinityWin is an independent Windows/WSL2 integration and is not affiliated
+with or endorsed by the upstream Trinity project.
