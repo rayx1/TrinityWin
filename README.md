@@ -47,8 +47,6 @@ The latest Windows release is available from the
 
 ### Quick download
 
-[**Download TrinityWin v0.3.0 for Windows (EXE)**](https://github.com/rayx1/TrinityWin/releases/download/v0.3.0/TrinityWin-v0.3.0-windows-x64.exe)
-
 You can also download the packaged ZIP, source archive, and SHA-256 checksums from
 the [GitHub release page](https://github.com/rayx1/TrinityWin/releases/tag/v0.3.0).
 
