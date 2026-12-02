@@ -1,4 +1,4 @@
-TrinityWin 0.3.0
+TrinityWin 0.3.1
 
 WINDOWS / WSL2 APPLICATION CONTRIBUTION
 

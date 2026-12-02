@@ -57,7 +57,7 @@ license, subject to the licenses of bundled dependencies.
 
 The managed Ubuntu environment and packages downloaded during backend setup
 retain their individual upstream licenses and notices. Ubuntu WSL images are
-available from <https://cloud-images.ubuntu.com/wsl/releases/noble/current/>.
+available from <https://cloud-images.ubuntu.com/wsl/releases/noble/20240423/>.
 
 This notice is informational and does not replace or modify any third-party
 license.

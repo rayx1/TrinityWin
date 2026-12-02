@@ -1,17 +1,21 @@
-# TrinityWin 0.3.0
+# TrinityWin 0.3.1
 
 TrinityWin is a standalone Windows interface and managed WSL2 backend for
 running Trinity RNA-Seq de novo assembly in its supported Linux environment.
 
 ## Download
 
-Download `TrinityWin-v0.3.0-windows-x64.exe`, verify it against
+Download `TrinityWin-v0.3.1-windows-x64.exe`, verify it against
 `SHA256SUMS.txt`, and run it on 64-bit Windows 10 21H2 or Windows 11.
 
 The executable contains the Windows launcher, Python/Tk runtime, application
 license, and third-party license notices. It does not contain Trinity or
 Ubuntu. Backend setup downloads a checksum-pinned Ubuntu 24.04 WSL image and
 Trinity 2.15.2 when the user requests installation.
+
+If v0.3.0 failed with `pipefail: invalid option name`, open v0.3.1 and select
+**WSL2 & Backend → Install / repair Trinity backend**. The app can reuse an
+existing TrinityWin WSL2 distribution.
 
 ## Key functions
 
@@ -39,24 +43,3 @@ TrinityWin application code and original assets are licensed under the BSD
 3-Clause License. See `LICENSE`. Bundled and downloaded components retain their
 respective licenses; see `THIRD_PARTY_NOTICES.md` and
 `THIRD_PARTY_LICENSES/`.
-
-## Download TrinityWin
-
-The latest Windows release is available from the
-[TrinityWin v0.3.0 release page](https://github.com/rayx1/TrinityWin/releases/tag/v0.3.0).
-
-### Quick download
-
-You can also download the packaged ZIP, source archive, and SHA-256 checksums from
-the [GitHub release page](https://github.com/rayx1/TrinityWin/releases/tag/v0.3.0).
-
-> **Requirements:** 64-bit Windows 10/11 with WSL2 support. TrinityWin installs
-> and manages Trinity RNA-Seq inside an isolated WSL2 environment.
->
-> **Windows security notice:** The current executable is not digitally signed,
-> so Microsoft Defender SmartScreen may display a warning on first launch.
-
-TrinityWin is an independent Windows/WSL2 integration developed by
-[Rashmiranjan Behera](https://rbehera.in). It is not affiliated with or endorsed
-by the upstream [Trinity RNA-Seq](https://github.com/trinityrnaseq/trinityrnaseq/)
-project.
