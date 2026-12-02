@@ -1,6 +1,19 @@
-# TrinityWin 0.3.0
+# TrinityWin 0.3.1
 
-Initial GitHub-ready Windows/WSL2 release.
+Fixes backend setup on Windows after a successful Ubuntu import.
+
+- Streams the setup script to Bash using UTF-8 with Linux line endings, fixing
+  the `pipefail: invalid option name` error.
+- Builds bamsifter against Ubuntu's packaged HTSlib. This avoids the failure
+  caused by missing build files in the vendored HTSlib source bundle.
+- Pairs the Ubuntu checksum with a dated image URL, handles localized WSL
+  distribution states, and verifies setup before marking the backend ready.
+- Improves recovery after an interrupted package install and checks cancellation
+  during image downloads. Dependency version checks keep their full output.
+
+If v0.3.0 hit the Bash error, replace the executable and choose **Install /
+repair Trinity backend** to reuse your imported WSL2 distribution. If setup
+still fails, share the activity log and Diagnostic details from the app.
 
 ## Highlights
 

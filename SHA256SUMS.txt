@@ -1,3 +1,3 @@
-434bb30eaa2dfda8584c1fcb447ad8774c171406a0764723bd69143fd3b51941  TrinityWin-v0.3.0-windows-x64.exe
-c1ce04179199cd6c55218e9f3f417ee45c7e8c46da59b688d5e1879c10dc54cd  TrinityWin-v0.3.0-windows-x64.zip
-29bfe2996c8c609be5c6baf140e1405d5de798e141cc7febab0d4fbe7797bf5c  TrinityWin-v0.3.0-source.zip
+448fb5b3baaf57f41eaf24e0ff81424905ca83553d7f60b14ccb49b4f8ed31c9  TrinityWin-v0.3.1-windows-x64.exe
+a7b7e605c52a8a13a824a90d51268174f09b369b12399917e62f05bc86dbf69c  TrinityWin-v0.3.1-windows-x64.zip
+1bd1be4009554f2692bf1f1191486f7e5bdf1ff296a11aacad54948f295b6644  TrinityWin-v0.3.1-source.zip
